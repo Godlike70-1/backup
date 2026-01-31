@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "sku": "USB-C-CHARGER", "qty": 2, "price": 1500 },
+    { "sku": "SSD-1TB", "qty": 1, "price": 8500 }
+  ],
+  "currency": "NPR",
+  "shipping_address": "Kathmandu, Nepal"
+}
